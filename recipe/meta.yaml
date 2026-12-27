@@ -3,7 +3,7 @@
 
 package:
   name: r-weights
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6cc1c5020aad9d86cd38e65cad07958220f2f3e35e0e4bf81110c384be1599ea
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
